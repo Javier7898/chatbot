@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml>
+
+<category>
+        <pattern>APA JUDUL SKRIPSI KAMU</pattern>
+        <template>Judul skripsi saya adalah: Analisis Sentimen Masyarakat Terhadap E-Wallet OVO, GoPay, dan DANA Menggunakan Data Scrape.</template>
+    </category>
+
+    <category>
+        <pattern>KENAPA OVO GOPAY DAN DANA</pattern>
+        <template>Ketiganya adalah pemain kunci dan paling dominan di pasar e-wallet Indonesia, sehingga representatif untuk melihat tren dan persepsi pengguna.</template>
+    </category>
+
+    <category>
+        <pattern>APA TUJUAN PENELITIAN INI</pattern>
+        <template>Tujuan utamanya adalah untuk mengukur dan membandingkan sentimen masyarakat terhadap masing-masing e-wallet serta mengidentifikasi faktor-faktor yang mempengaruhinya.</template>
+    </category>
+
+    <category>
+        <pattern>DARI MANA DATA DIPEROLEH</pattern>
+        <template>Data diperoleh melalui teknik data scraping dari platform publik seperti Twitter atau review aplikasi.</template>
+    </category>
+
+    <category>
+        <pattern>METODE ANALISIS SENTIMEN APA YANG DIGUNAKAN</pattern>
+        <template>Penelitian ini menggunakan metode **[Sebutkan Metode Anda, misal: Machine Learning]** untuk mengklasifikasikan komentar menjadi sentimen Positif, Negatif, atau Netral.</template>
+    </category>
+
+    <category>
+        <pattern>APA HASIL UTAMA DARI SKRIPSI</pattern>
+        <template>
+            *Contoh Jawaban:* Temuan utama menunjukkan bahwa **[E-Wallet A]** memiliki proporsi sentimen **Positif** tertinggi, didorong oleh **[Sebutkan Faktor]**.
+        </template>
+    </category>
+
+<category>
+        <pattern>BERAPA BANYAK DATA *</pattern>
+        <template>Sebanyak [Jumlah Aktual] data teks berhasil dikumpulkan dan dianalisis dalam penelitian ini.</template>
+    </category>
+
+    <category>
+        <pattern>* APA HASILNYA</pattern>
+        <template><srai>APA HASIL UTAMA DARI SKRIPSI</srai></template>
+    </category>
+
+<category>
+        <pattern>*</pattern>
+        <template>
+            <random>
+                <li>🤔 Maaf, saya belum diprogram untuk menjawab pertanyaan tersebut.</li>
+                <li>Saya masih fokus pada topik skripsi: analisis sentimen e-wallet. Coba tanyakan tentang OVO, GoPay, atau DANA.</li>
+                <li>Itu pertanyaan menarik, tapi sayangnya di luar cakupan pengetahuan saya saat ini.</li>
+                <li>Bisa jelaskan lebih spesifik atau coba tanyakan hal lain terkait FAQ skripsi ini?</li>
+            </random>
+        </template>
+    </category>
+    
+</aiml>
